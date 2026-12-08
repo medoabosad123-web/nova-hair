@@ -6,4 +6,4 @@ h2 { color: #0b3c49; }
 .card { background: white; padding: 18px; margin: 10px auto; max-width: 400px; border-radius: 12px; border-right: 5px solid #c9a24b; }
 .btn { display: inline-block; background: #25D366; color: black; padding: 12px 24px; border-radius: 30px; text-decoration: none; font-weight: bold; }
 .logo { width: 140px; max-width: 100%; }
-footer { background: #0b3c49; color: white; padding: 20px; }
+footer { background: #0b3c49; color: white; padding: 20px; }.logo { clip-path: circle(39.4%); }
