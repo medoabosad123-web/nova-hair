@@ -68,7 +68,8 @@ footer { background: #3b4a32; color: #fff; padding: 22px; margin-top: 30px; }
 .hide.show { opacity: 1; transform: none; }
 
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-@keyframes flow { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes flow { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } } .tech span { display: block; margin-top: 6px; text-align: right; }
+.tech .sub2 { color: #6b7b5c; font-weight: bold; text-align: center; }
 @keyframes pulse {
   0% { box-shadow: 0 0 0 0 rgba(37,211,102,.6); }
   70% { box-shadow: 0 0 0 16px rgba(37,211,102,0); }
