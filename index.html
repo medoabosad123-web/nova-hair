@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nova Hair مركز زراعة وعلاج الشعر في المهندسين. تقنيات FUE وDHI وFUT وجلسات PRP. احجز استشارتك عبر واتساب.">
   <link rel="stylesheet" href="style.css">
   <title>Nova Hair | مركز زراعة الشعر</title>
 </head>
@@ -69,7 +70,7 @@
     <p class="note">قبل أي إجراء يتم فحص الفروة وتحديد الخطة المناسبة لحالتك. قد يحدث تورم أو احمرار مؤقت بعد الجلسة، وتختلف النتائج من شخص لآخر.</p>
   </section>
 
-  <section>
+  <section id="works">
     <h2>من أعمالنا</h2>
     <figure class="work">
       <img src="work1.jpg" alt="الحالة الأولى" onerror="this.closest('figure').style.display='none'">
@@ -95,7 +96,7 @@
       </div>
       <div class="row">
         <span class="ic">📞</span>
-        <div><small>رقم الموبايل</small><strong><bdi>01132448522</bdi></strong></div>
+        <div><small>رقم الموبايل</small><strong><a href="tel:+201132448522"><bdi>01132448522</bdi></a></strong></div>
       </div>
       <div class="row">
         <span class="ic">🕙</span>
@@ -123,6 +124,12 @@
     });
   }, { threshold: 0.1 });
   items.forEach(el => { el.classList.add('hide'); watcher.observe(el); });
+
+  window.addEventListener('load', () => {
+    const sec = document.getElementById('works');
+    const anyVisible = [...sec.querySelectorAll('.work')].some(f => f.style.display !== 'none');
+    if (!anyVisible) sec.style.display = 'none';
+  });
   </script>
 </body>
 </html>
