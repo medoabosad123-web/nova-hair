@@ -12,7 +12,7 @@ h1 { font-size: 42px; margin: 5px 0; }
 h2 { color: #3b4a32; margin-bottom: 18px; }
 section { padding: 25px 20px; }
 
-.logo { width: 140px; max-width: 100%; border-radius: 50%; animation: float 4s ease-in-out infinite; }
+.logo { width: 140px; max-width: 100%; clip-path: circle(39.4%); animation: float 4s ease-in-out infinite; }
 
 .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 15px; }
 .btn {
@@ -34,7 +34,8 @@ section { padding: 25px 20px; }
 }
 .card:hover { transform: translateY(-5px); box-shadow: 0 14px 26px rgba(0,0,0,.14); }
 .tech b { display: block; color: #3b4a32; font-size: 20px; }
-.tech span { color: #555; }
+.tech span { display: block; margin-top: 6px; text-align: right; color: #555; }
+.tech .sub2 { color: #6b7b5c; font-weight: bold; text-align: center; }
 
 .work { background: #fff; max-width: 420px; margin: 18px auto; border-radius: 16px; overflow: hidden; box-shadow: 0 6px 18px rgba(0,0,0,.1); transition: transform .3s; }
 .work:hover { transform: translateY(-5px); }
@@ -54,8 +55,9 @@ section { padding: 25px 20px; }
 .ic { font-size: 26px; }
 .row small { display: block; color: #777; }
 .row strong { color: #3b4a32; }
+.row a { color: #3b4a32; text-decoration: none; font-weight: bold; }
 
-footer { background: #3b4a32; color: #fff; padding: 22px; margin-top: 30px; }
+footer { background: #3b4a32; color: #fff; padding: 22px 22px 90px; margin-top: 30px; }
 
 .float-wa {
   position: fixed; bottom: 20px; left: 20px; width: 58px; height: 58px;
@@ -68,8 +70,7 @@ footer { background: #3b4a32; color: #fff; padding: 22px; margin-top: 30px; }
 .hide.show { opacity: 1; transform: none; }
 
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-@keyframes flow { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } } .tech span { display: block; margin-top: 6px; text-align: right; }
-.tech .sub2 { color: #6b7b5c; font-weight: bold; text-align: center; }
+@keyframes flow { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
 @keyframes pulse {
   0% { box-shadow: 0 0 0 0 rgba(37,211,102,.6); }
   70% { box-shadow: 0 0 0 16px rgba(37,211,102,0); }
@@ -78,5 +79,5 @@ footer { background: #3b4a32; color: #fff; padding: 22px; margin-top: 30px; }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
-  .hide { opacity: 1; transform: none; } https://github.com/medoabosad123-web/nova-hair/edit/main/style.css
+  .hide { opacity: 1; transform: none; }
 }
