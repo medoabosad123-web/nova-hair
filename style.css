@@ -78,5 +78,5 @@ footer { background: #3b4a32; color: #fff; padding: 22px; margin-top: 30px; }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
-  .hide { opacity: 1; transform: none; }
+  .hide { opacity: 1; transform: none; } https://github.com/medoabosad123-web/nova-hair/edit/main/style.css
 }
