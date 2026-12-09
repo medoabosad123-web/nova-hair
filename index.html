@@ -4,14 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="style.css">
-  <title>Nova Hair | زراعة الشعر في المهندسين</title>
+  <title>Nova Hair | مركز زراعة الشعر</title>
 </head>
 <body>
+
   <header>
-    <img class="logo" src="Logo.png" alt="">
+    <img class="logo" src="Logo.png" alt="Nova Hair">
     <h1 dir="ltr">Nova Hair</h1>
-    <p>مركز زراعة وعلاج الشعر بالمهندسين</p>
-    <a class="btn" href="https://wa.me/201069433957">احجز عبر واتساب</a>
+    <p class="sub">مركز زراعة وعلاج الشعر</p>
+    <div class="actions">
+      <a class="btn wa" href="https://wa.me/201132448522">احجز عبر واتساب</a>
+      <a class="btn call" href="tel:+201132448522">اتصل الآن</a>
+    </div>
   </header>
 
   <section>
@@ -28,13 +32,66 @@
   </section>
 
   <section>
-    <h2>تواصل معنا</h2>
-    <p>41 شارع البطل أحمد عرابي، المهندسين</p>
-    <p>مواعيد العمل: من 10 صباحًا حتى 10 مساءً</p>
-    <p><a href="tel:+201069433957">اتصل بنا: <bdi>01069433957</bdi></a></p>
-    <p><a href="https://www.google.com/maps/search/?api=1&query=41+البطل+أحمد+عرابي+المهندسين">الموقع على الخريطة</a></p>
+    <h2>التقنيات المستخدمة</h2>
+    <div class="card tech"><b dir="ltr">FUE</b><span>اكتب هنا شرح التقنية بكلام العميل.</span></div>
+    <div class="card tech"><b dir="ltr">DHI</b><span>اكتب هنا شرح التقنية بكلام العميل.</span></div>
+    <div class="card tech"><b dir="ltr">FUT</b><span>اكتب هنا شرح التقنية بكلام العميل.</span></div>
   </section>
 
-  <footer>Nova Hair</footer>
+  <section>
+    <h2>من أعمالنا</h2>
+    <figure class="work">
+      <img src="work1.jpg" alt="الحالة الأولى" onerror="this.closest('figure').style.display='none'">
+      <figcaption><b>عنوان الحالة</b><span>التقنية: FUE</span><span>اكتب هنا معلومات الحالة.</span></figcaption>
+    </figure>
+    <figure class="work">
+      <img src="work2.jpg" alt="الحالة الثانية" onerror="this.closest('figure').style.display='none'">
+      <figcaption><b>عنوان الحالة</b><span>التقنية: DHI</span><span>اكتب هنا معلومات الحالة.</span></figcaption>
+    </figure>
+    <figure class="work">
+      <img src="work3.jpg" alt="الحالة الثالثة" onerror="this.closest('figure').style.display='none'">
+      <figcaption><b>عنوان الحالة</b><span>التقنية: FUT</span><span>اكتب هنا معلومات الحالة.</span></figcaption>
+    </figure>
+    <p class="note">النتائج تختلف من شخص لآخر.</p>
+  </section>
+
+  <section>
+    <h2>تواصل معنا</h2>
+    <div class="frame">
+      <div class="row">
+        <span class="ic">📍</span>
+        <div><small>العنوان</small><strong>41 شارع البطل أحمد عرابي، المهندسين</strong></div>
+      </div>
+      <div class="row">
+        <span class="ic">📞</span>
+        <div><small>رقم الموبايل</small><strong><bdi>01132448522</bdi></strong></div>
+      </div>
+      <div class="row">
+        <span class="ic">🕙</span>
+        <div><small>مواعيد العمل</small><strong>من 10 صباحًا حتى 10 مساءً</strong></div>
+      </div>
+      <div class="actions">
+        <a class="btn call" href="tel:+201132448522">اتصل بنا</a>
+        <a class="btn map" href="https://www.google.com/maps/search/?api=1&query=41+البطل+أحمد+عرابي+المهندسين">الموقع على الخريطة</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>Nova Hair © جميع الحقوق محفوظة</footer>
+
+  <a class="float-wa" href="https://wa.me/201132448522" aria-label="واتساب">💬</a>
+
+  <script>
+  const items = document.querySelectorAll('h2, .card, .work, .frame');
+  const watcher = new IntersectionObserver(list => {
+    list.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('show');
+        watcher.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  items.forEach(el => { el.classList.add('hide'); watcher.observe(el); });
+  </script>
 </body>
 </html>
